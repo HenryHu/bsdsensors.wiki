@@ -4,18 +4,33 @@ Requests can be sent with "bsdsensors --request '<request>'". It can be in JSON 
 
 # Fan Control
 ## Set Control Method
-`fan_control { name: "SYSFAN" set_method { method: "SmartFan IV" }}`
+`fan_control {
+  name: "SYSFAN"
+  set_method { method: "SmartFan IV" }
+}`
 
 ## Set Temp Source
-`fan_control { name: "SYSFAN" set_temp_source { source: "PECI }}`
+`fan_control {
+  name: "SYSFAN"
+  set_temp_source { source: "PECI }
+}`
 
 ## Nuvoton specific
 ### Manual method: set output level
-`fan_control { name: "SYSFAN" nuvoton { manual_change_percent { percent: 50 }}}`
+`fan_control {
+  name: "SYSFAN"
+  nuvoton { manual_change_percent { percent: 50 }}
+}`
 
 ### SmartFan IV requests
 #### Add Control Point
-`fan_control { name: "SYSFAN" nuvoton { smart_fan_iv { add_control_point { temp: 30 percent: 20}}}}`
+`fan_control {
+  name: "SYSFAN"
+  nuvoton { smart_fan_iv { add_control_point { temp: 30 percent: 20}}}
+}`
 
 #### Delete Control Point
-`fan_control { name: "SYSFAN" nuvoton { smart_fan_iv { del_control_point { temp: 30 }}}}`
+`fan_control {
+  name: "SYSFAN"
+  nuvoton { smart_fan_iv { del_control_point { temp: 30 }}}
+}`
