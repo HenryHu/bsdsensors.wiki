@@ -34,3 +34,10 @@ Requests can be sent with "bsdsensors --request '<request>'". It can be in JSON 
   name: "SYSFAN"
   nuvoton { smart_fan_iv { del_control_point { temp: 30 }}}
 }`
+
+# Temp Sensortemp
+## Set source
+`temp {
+  name: "SMIOVT2"
+  set_source { source: "Source28"}
+}`
